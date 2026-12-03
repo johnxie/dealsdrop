@@ -10,9 +10,9 @@
 - **Open data.** The full list is published as [JSON](generated/deals.json) and [CSV](generated/deals.csv) with category, discount, code and end-date fields.
 - **Year-round seasons are coming.** Black Friday and Cyber Monday are live now; Christmas, Diwali, Prime Day and lifetime deals are coming.
 
-**822 verified deals across 15 categories** — software, AI, hosting, courses, gadgets, home, fashion, gaming, travel and streaming, from stores in the US, India and worldwide. No affiliate links, no tracking parameters, no paid placements.
+**823 verified deals across 15 categories** — software, AI, hosting, courses, gadgets, home, fashion, gaming, travel and streaming, from stores in the US, India and worldwide. No affiliate links, no tracking parameters, no paid placements.
 
-[![Validate](https://github.com/nick-choudhary/dealsdrop/actions/workflows/validate.yml/badge.svg)](.github/workflows/validate.yml) ![Deals](https://img.shields.io/badge/deals-822-black) ![Last verified](https://img.shields.io/badge/last_verified-2026--11--27-informational) ![Affiliate links](https://img.shields.io/badge/affiliate_links-0-success) ![License](https://img.shields.io/badge/data-CC0--1.0-lightgrey)
+[![Validate](https://github.com/nick-choudhary/dealsdrop/actions/workflows/validate.yml/badge.svg)](.github/workflows/validate.yml) ![Deals](https://img.shields.io/badge/deals-823-black) ![Last verified](https://img.shields.io/badge/last_verified-2026--12--03-informational) ![Affiliate links](https://img.shields.io/badge/affiliate_links-0-success) ![License](https://img.shields.io/badge/data-CC0--1.0-lightgrey)
 
 > Black Friday is **Fri Nov 27, 2026** · Cyber Monday is **Mon Nov 30, 2026**. Every row links to the official vendor page. Prices change fast; check the final price at checkout.
 >
@@ -22,7 +22,7 @@
 
 | Category | Deals |
 |---|---:|
-| 🤖 [AI Tools](#ai-tools) | 79 |
+| 🤖 [AI Tools](#ai-tools) | 80 |
 | 🛠️ [Developer Tools](#developer-tools) | 83 |
 | ☁️ [Hosting, Cloud & Domains](#hosting-cloud-domains) | 32 |
 | 🧱 [Website Builders, Templates & WordPress](#website-builders-templates-wordpress) | 31 |
@@ -43,25 +43,25 @@
 
 | Deal | What you get | Code | Ends |
 |---|---|---|---|
-| [Hindware chimney on Flipkart](https://www.flipkart.com/) | Hindware Ripple Plus 90 cm autoclean chimney at Rs 14,990 (MRP Rs 44,990) in the Flipkart Black Friday Sale. (₹14,990, was ₹44,990) | — | Nov 27 |
-| [iPhone Air 512GB on Flipkart](https://www.flipkart.com/) | iPhone Air 512GB at Rs 1,21,900 in the Black Friday Sale, plus Rs 4,000 off with eligible Axis or SBI cards; ends Nov 27. (₹1,21,900) | — | Nov 27 |
-| [LG 251L fridge on Flipkart](https://www.flipkart.com/) | LG 251 L frost-free double-door refrigerator at Rs 26,533 (MRP Rs 36,990) in the Black Friday Sale; SBI card EMI 10% off. (₹26,533, was ₹36,990) | — | Nov 27 |
-| [MSC Cruises Black Friday](https://www.msccruisesusa.com/deals/black-friday-cruise-deals) | Up to 40% off sailings worldwide plus up to $1,000 onboard credit; through Nov 27. | — | Nov 27 |
-| [ON1 Photo RAW 2027](https://www.on1.com/landing/black-friday/) | ON1 Photo RAW 2027 for $59.99 (one-time purchase), until Nov 27. | — | Nov 27 |
-| [POCO X8 Pro Max on Flipkart](https://www.flipkart.com/) | POCO X8 Pro Max 12GB+256GB listed at Rs 45,999 in the Flipkart Black Friday Sale (Nov 21-27). (₹45,999) | — | Nov 27 |
-| [Rapid Indexer](https://rapid-indexer.com/) | 20% off Rapid Indexer, until Nov 27. | — | Nov 27 |
-| [realme P4x 5G on Flipkart](https://www.flipkart.com/) | realme P4x 5G 8GB+128GB listed at Rs 23,999 in the Flipkart Black Friday Sale (Nov 21-27). (₹23,999) | — | Nov 27 |
-| [Apiko](https://apiko.app/) | Bonus credits on Apiko plans, until Nov 28. | — | Nov 28 |
-| [HP OmniBook 5 14" OLED at Best Buy](https://www.bestbuy.com/black-friday) | Doorbuster: HP OmniBook 5 14-inch 2K OLED touchscreen laptop for $449.99, $350 off. ($449.99, was $799.99) | — | Nov 28 |
-| [HP.com Black Friday coupons](https://www.hp.com/us-en/shop/slp/black-friday-sale/laptops) | $25 off consumer PCs $650+ (GRAVY25) or $100 off $1,200+ (FEAST100), Nov 22-28. | `FEAST100` | Nov 28 |
-| [MacBook Air 13-inch at Best Buy](https://www.bestbuy.com/black-friday) | Apple MacBook Air 13-inch for $1,049, $250 off; iPhone 17 Pro and Pro Max also $100 off. ($1,049, was $1,299) | — | Nov 28 |
-| [Rank Math PRO](https://rankmath.com/offer/) | 60% off Rank Math PRO, until Nov 28. | — | Nov 28 |
-| [Remotr](https://remotr.app/) | 30% off Remotr with code 1RDUW7I6, until Nov 28. | `1RDUW7I6` | Nov 28 |
-| [TCL 65-inch 4K Fire TV at Best Buy](https://www.bestbuy.com/black-friday) | TCL 65-inch 4K Fire TV for $229.99, $240 off. ($229.99, was $469.99) | — | Nov 28 |
+| [Bimg AI](https://bimg.ai/black-friday) | 50% off Bimg AI, until Dec 3. | — | Dec 3 |
+| [DataCamp Premium](https://www.datacamp.com/promo/black-friday-2026) | 60% off a year of Premium: $132 instead of $330. ($132, was $330) | — | Dec 3 |
+| [Internxt](https://internxt.com/black-friday) | Up to 85% off Internxt, until Dec 3. | — | Dec 3 |
+| [Iruka](https://iruka.sh/black-friday) | 30% off Iruka with code BF30, until Dec 3. | `BF30` | Dec 3 |
+| [Paperlight](https://getpaperlight.com/) | 33% off Paperlight with code LAUNCH, until Dec 3. | `LAUNCH` | Dec 3 |
+| [Plerdy](https://plerdy.com/black-friday/) | 50% off Plerdy for the first year with code plerdyBF2026, until Dec 3. | `plerdyBF2026` | Dec 3 |
+| [Posteady](https://www.posteady.com/black-friday) | 50% off Posteady for the first 3 months with code BF26, until Dec 3. | `BF26` | Dec 3 |
+| [Pulsetic](https://pulsetic.com/black-friday) | 40% off Pulsetic, until Dec 3. | — | Dec 3 |
+| [Quark Expeditions Black Friday](https://www.quarkexpeditions.com/black-friday) | Up to 40% off select Arctic and Antarctic expeditions booked by Dec 3. | — | Dec 3 |
+| [RewriteBar](https://rewritebar.com/) | 50% off RewriteBar with code BF2026, until Dec 3. | `BF2026` | Dec 3 |
+| [ShadcnSpace](https://shadcnspace.com) | 40% off ShadcnSpace with code BFCM, until Dec 3. | `BFCM` | Dec 3 |
+| [Virgin Voyages Black Friday](https://www.virginvoyages.com/deals) | Up to 80% off for the second sailor plus up to $600 bar credit; book by Dec 3. | — | Dec 3 |
+| [8kSec Academy](https://academy.8ksec.io/) | 15% off 8kSec Academy with code BLACKFRIDAY15, until Dec 4. | `BLACKFRIDAY15` | Dec 4 |
+| [Aptakube](https://aptakube.com/pricing) | 30% off Aptakube with code BF2026, until Dec 4. | `BF2026` | Dec 4 |
+| [BarcodeCraft](https://www.barcodecraft.com/black-friday) | 50% off BarcodeCraft (lifetime license), until Dec 4. | — | Dec 4 |
 
 ## AI Tools
 
-79 deals · sorted A–Z · [back to top](#contents)
+80 deals · sorted A–Z · [back to top](#contents)
 
 | Deal | What you get | Code | Ends |
 |---|---|---|---|
@@ -131,6 +131,7 @@
 | [Slashspace](https://www.slashspace.ai/) | 51% off Slashspace (lifetime license) with code BF2026. | `BF2026` | — |
 | [Stashkin](https://stashkin.com/pricing) | 50% off Stashkin for the first year with code BF2026, until Dec 1. | `BF2026` | Dec 1 |
 | [Synthesia](https://www.synthesia.io/pricing) | Up to 50% off Synthesia on annual plans. | — | — |
+| [Taskade](https://www.taskade.com/pricing) | 30% off the first year on a yearly plan for new subscribers with code CYBER, until Dec 31. | `CYBER` | Dec 31 |
 | [Tidio](https://www.tidio.com/black-friday/) | 20% off Tidio for the first 2 months, until Dec 8. | — | Dec 8 |
 | [Transcribee](https://transcribee.io/black-friday/) | 40% off Transcribee for the first year with code BF2026, until Nov 30. | `BF2026` | Nov 30 |
 | [TranslateManga](https://translatemanga.net/?pricing_mode=annual) | 40% off TranslateManga on monthly plans, until Dec 1. | — | Dec 1 |

@@ -1,6 +1,6 @@
 {
   "generated_from": "data/deals/*.yaml",
-  "count": 822,
+  "count": 823,
   "deals": [
     {
       "id": "abcontents",
@@ -1481,6 +1481,30 @@
       "affiliate": false,
       "disclosure": {
         "affiliated": false
+      },
+      "status": "active"
+    },
+    {
+      "id": "taskade-cyber",
+      "name": "Taskade",
+      "vendor": "Taskade",
+      "vendor_domain": "taskade.com",
+      "category": "ai",
+      "deal_description": "30% off the first year on a yearly plan for new subscribers with code CYBER, until Dec 31.",
+      "discount": {
+        "type": "percent",
+        "value": 30,
+        "up_to": false
+      },
+      "coupon_code": "CYBER",
+      "url": "https://www.taskade.com/pricing",
+      "end_date": "2026-12-31",
+      "verified_on": "2026-12-03",
+      "added_by": "johnxie",
+      "affiliate": false,
+      "disclosure": {
+        "affiliated": true,
+        "relationship": "Team at Taskade"
       },
       "status": "active"
     },
