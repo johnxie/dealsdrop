@@ -1302,25 +1302,6 @@
     affiliated: false
   status: active
 
-- id: tidio
-  name: Tidio
-  vendor: Tidio
-  vendor_domain: tidio.com
-  category: ai
-  deal_description: 20% off Tidio for the first 2 months, until Dec 8.
-  discount:
-    type: percent
-    value: 20
-    up_to: false
-  url: https://www.tidio.com/black-friday/
-  end_date: '2026-12-08'
-  verified_on: '2026-11-26'
-  added_by: nick-choudhary
-  affiliate: false
-  disclosure:
-    affiliated: false
-  status: active
-
 - id: taskade-cyber
   name: Taskade
   vendor: Taskade
@@ -1340,6 +1321,25 @@
   disclosure:
     affiliated: true
     relationship: Team at Taskade
+  status: active
+
+- id: tidio
+  name: Tidio
+  vendor: Tidio
+  vendor_domain: tidio.com
+  category: ai
+  deal_description: 20% off Tidio for the first 2 months, until Dec 8.
+  discount:
+    type: percent
+    value: 20
+    up_to: false
+  url: https://www.tidio.com/black-friday/
+  end_date: '2026-12-08'
+  verified_on: '2026-11-26'
+  added_by: nick-choudhary
+  affiliate: false
+  disclosure:
+    affiliated: false
   status: active
 
 - id: transcribee
